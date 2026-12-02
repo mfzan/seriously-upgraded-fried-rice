@@ -13,7 +13,7 @@ Wok-Edge Soy Caramelization with Lap Cheong & Shrimp
 Serves 2 generously. Active cooking: 15 minutes. The rice must be cooked the day before.
 
 WHY THIS IS AN UPGRADE
-Most home fried rice fails in the same three ways: soft grains that clump, sauce dumped straight onto the rice so it steams instead of fries, and one flat salty note. This recipe fixes all three. Day-old jasmine rice goes into a screaming-hot wok, the protein is a sweet-savoury pair - lap cheong (Chinese sausage) and shrimp - and the soy sauce never touches the rice directly: it is drizzled around the bare, blazing edge of the wok, where it boils, darkens and caramelizes in seconds before it is folded through. The result is smoky, glossy, separate grains with a faint char at the edges - restaurant fried rice, from a home stove.
+Most home fried rice fails three ways: grains that clump, sauce dumped straight on the rice so it steams instead of fries, and one flat salty note. This recipe fixes all three. Day-old jasmine rice hits a screaming-hot wok, the protein is a sweet-savoury pair - lap cheong (Chinese sausage) and shrimp - and the soy sauce never touches the rice directly: it is drizzled around the bare, blazing wok edge, where it boils, darkens and caramelizes in seconds before being folded through. The result: smoky, glossy, separate grains with a faint char - restaurant fried rice from a home stove.
 
 INGREDIENTS
 
@@ -47,7 +47,7 @@ The aromatics
 
 METHOD
 
-1. Prep everything first (5 minutes). Break the cold rice apart with wet hands until no clumps remain. Set the sauce bowl, proteins, vegetables and aromatics in small bowls beside the stove - once the wok is hot, there is no time to chop.
+1. Prep everything first (5 minutes). Break the cold rice apart with wet hands until no clumps remain. Set everything in small bowls beside the stove - once the wok is hot, there is no time to chop.
 
 2. Scramble the eggs (1 minute, high heat). Heat 1 teaspoon of the oil in a wok over high heat until it shimmers. Pour in the eggs, let them set for 10 seconds, then push and fold with a spatula for 30 seconds until just-set ribbons form. Tip onto a plate - slightly underdone is right, they finish in the rice.
 
@@ -57,9 +57,9 @@ METHOD
 
 5. Bloom the aromatics (30 seconds, high heat). Add the garlic, ginger and spring onion whites to the wok. Stir constantly for 30 seconds until fragrant - the garlic should smell nutty, never brown.
 
-6. Fry the rice (3 minutes, highest heat). Add the carrot and the cold rice. Press the rice flat against the wok with the spatula, leave it 20 seconds to catch a little char, then fold and repeat for 2-3 minutes. You want to hear a constant sizzle; if it goes quiet, the wok is too cool - wait, don't stir.
+6. Fry the rice (3 minutes, highest heat). Add the carrot and the cold rice. Press the rice flat against the wok, leave it 20 seconds to catch a little char, then fold and repeat for 2-3 minutes. Listen for a constant sizzle; if it goes quiet, the wok is too cool - wait, don't stir. (Electric stove? Use a flat-bottomed wok or large skillet and preheat it 2 minutes longer.)
 
-7. The wok-edge soy caramelization (45 seconds, highest heat). Push the rice to one side so a crescent of bare wok shows. Pour the sauce in a thin stream around that bare, blazing edge - not onto the rice. It will hiss, bubble and darken in 15-20 seconds. As soon as it thickens and smells smoky-sweet, toss the rice through it. This is the whole upgrade: sauce caramelized on hot steel, not steamed into soft grains.
+7. The wok-edge soy caramelization (45 seconds, highest heat). Push the rice aside so a crescent of bare wok shows. Pour the sauce in a thin stream around that bare, blazing edge - not onto the rice. It hisses, bubbles and darkens in 15-20 seconds. As soon as it thickens and smells smoky-sweet, toss the rice through it. That is the whole upgrade: sauce caramelized on hot steel, not steamed into soft grains.
 
 8. Finish (1 minute, high heat). Fold in the eggs, sausage, shrimp, peas and spring onion greens. Toss for 1 minute until everything is hot and glossy. Taste - it should be savoury, faintly sweet, smoky. Serve at once, with chilli crisp on the side.
 
@@ -73,7 +73,7 @@ THREE TIPS: THE NEVER-SOGGY TRIO
 
 1. Cold, dry, day-old rice. Fresh rice is too wet and steams into mush. Cook jasmine rice the day before, spread it on a tray to cool, then chill it uncovered overnight - the fridge dries the surface of every grain so they fry separately.
 
-2. A wok hotter than you think, and never crowd it. The wok must be smoking before the rice goes in, and the rice must fit in one layer. If you double the recipe, cook it in two batches - a crowded wok drops the temperature and the rice boils in its own steam.
+2. A wok hotter than you think, and never crowd it. The wok must be smoking before the rice goes in, and the rice must sit in one layer. Doubling the recipe? Cook two batches - a crowded wok drops the temperature and the rice boils in its own steam.
 
 3. Sauce around the edge, never on top. Pouring sauce onto the rice soaks the grains before the heat can fry them. Drizzled onto bare hot steel, the sauce reduces and caramelizes in seconds, coating the grains in flavour instead of water.
 """
